@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Rapids Adventure Rafting</title>
+    <meta name="description" content="Get in touch with Rapids Adventure Rafting for river trip reservations, general questions, website feedback, and team details.">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <!-- Keep existing site logo and navigation -->
+    </header>
+
+    <main>
+        <section class="contact-info">
+            <h1>Contact Us</h1>
+            <p><strong>Address:</strong> 7 Wole Olateju Cres, Lekki Phase I 101241</p>
+            <p><strong>Phone:</strong> +234-705-977-9862</p>
+            <p><strong>Email:</strong> info@rapidsadventurerafting.com</p>
+
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2329.157246106134!2d3.457689473347355!3d6.446726011762568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf4f86284fc2f%3A0x4647d48524501f23!2s7%20Wole%20Olateju%20Cres%2C%20Lekki%20Phase%20I%2C%20Lekki%20106104%2C%20Lagos!5e0!3m2!1sen!2sng!4v1795731459261!5m2!1sen!2sng" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Company Location Map">
+                </iframe>
+            </div>
+            <section class="team-profiles">
+                <h2>Meet Our Team</h2>
+                <div class="employee-grid">
+                    <figure>
+                        <img src="images/guide-lead.jpg" alt="Portrait of Elena Vance, Lead River Guide">
+                        <figcaption>Emma paul — Lead River Guide</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/safety-director.jpg" alt="Portrait of Marcus Reid, Safety Director">
+                        <figcaption>John Thomas — Safety Director</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/trip-coordinator.jpg" alt="Portrait of Hannah Park, Trip Coordinator">
+                        <figcaption>Eliza west — Trip Coordinator</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <h2>Send Us a Message</h2>
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="user-name">Full Name</label>
+                        <input type="text" id="user-name" name="user_name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="user-email">Email Address</label>
+                        <input type="email" id="user-email" name="user_email" required>
+                    </div>
+
+                    <fieldset class="form-group">
+                        <legend>Purpose of Message</legend>
+                        <div class="radio-option">
+                            <input type="radio" id="purpose-general" name="message_purpose" value="general-inquiry" required>
+                            <label for="purpose-general">General Inquiry</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="purpose-reservation" name="message_purpose" value="reservation-question">
+                            <label for="purpose-reservation">Reservation Question</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="purpose-suggestion" name="message_purpose" value="website-suggestion">
+                            <label for="purpose-suggestion">Website Suggestion</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="message-body">Message</label>
+                        <textarea id="message-body" name="message_body" rows="5" required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-option">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="subscribe">
+                        <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </section>
+    </main>
+
+    <footer>
+        <!-- Keep existing footer content -->
+    </footer>
+</body>
+
+</html>
